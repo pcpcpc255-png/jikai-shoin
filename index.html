@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>字海書院 - 辞書専門古本店</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <h1>字海書院</h1>
+        <p class="subtitle">― 辞書・事典・言葉の拠所 ―</p>
+    </div>
+</header>
+
+<main>
+    <section class="about-section">
+        <h2>書院について</h2>
+        <p>古辞書の影印本から最新の国語辞典まで幅広く扱っております。言葉の海を渡るための「舟」を、一艘ずつ丁寧にお手入れして次の方へ繋ぐのが当院の務めです。</p>
+        <p class="disclaimer">※なお、このサイトは架空の書店設定に基づいています。</p>
+    </section>
+
+    <div class="search-container">
+        <label for="searchInput">目録検索：</label>
+        <input type="text" id="searchInput" placeholder="書名・著者・出版社で検索...">
+    </div>
+
+    <div class="table-wrapper">
+        <table id="inventoryTable">
+            <thead>
+                <tr>
+                    <th>管理番号</th>
+                    <th>書名</th>
+                    <th>編著者</th>
+                    <th>出版社</th>
+                    <th>刊行</th>
+                    <th>状態</th>
+                    <th>価格</th>
+                </tr>
+            </thead>
+            <tbody id="inventoryBody">
+                </tbody>
+        </table>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 字海書院 蔵書目録</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
